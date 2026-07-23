@@ -1,0 +1,8 @@
+toast.cleanroomupdater.ready.title=Update ready
+toast.cleanroomupdater.ready.restart=Restart launcher
+toast.cleanroomupdater.ready.nextlaunch=Next launch
+config.cleanroomupdater.title=Cleanroom Updater
+config.cleanroomupdater.auto=Auto update: %s
+config.cleanroomupdater.cooldown.label=Release cooldown
+config.cleanroomupdater.cooldown=%s days
+config.cleanroomupdater.force=Force next launch: %s

@@ -1,0 +1,8 @@
+toast.cleanroomupdater.ready.title=更新已就绪
+toast.cleanroomupdater.ready.restart=重启启动器后生效
+toast.cleanroomupdater.ready.nextlaunch=下次启动生效
+config.cleanroomupdater.title=Cleanroom 更新器
+config.cleanroomupdater.auto=自动更新：%s
+config.cleanroomupdater.cooldown.label=版本冷静期
+config.cleanroomupdater.cooldown=%s 天
+config.cleanroomupdater.force=下次强制检查：%s

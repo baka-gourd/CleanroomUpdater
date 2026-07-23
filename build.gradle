@@ -178,6 +178,7 @@ jar {
     doFirst {
         manifest {
             def attribute_map = [:]
+            attribute_map['Main-Class'] = 'cc.nptr.cleanroomupdater.cli.CleanroomUpdaterCli'
             attribute_map['ModType'] = "CRL"
             if (configurations.contain.size() > 0) {
                 attribute_map['ContainedDeps'] = configurations.contain.collect { it.name }.join(' ')
